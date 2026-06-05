@@ -1,0 +1,8 @@
+# Large-scale Amazon product-reviews analysis with PySpark.
+# Developed and run on a Google Cloud Dataproc cluster (Spark 3.x) reading from GCS.
+# These are the client-side libraries; the heavy lifting runs on the Spark cluster.
+
+pyspark>=3.4
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
